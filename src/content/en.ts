@@ -108,6 +108,12 @@ export const en: SiteContent = {
     secondaryCta: 'See what PRO unlocks',
     badges: ['Free plan available', 'Works offline', 'Private by design'],
   },
+  promoVideo: {
+    eyebrow: 'See DriveCam in action',
+    title: 'Every drive, one tap away.',
+    description:
+      'Watch how DriveCam turns the phone you already carry into a reliable dashcam.',
+  },
   stats: {
     eyebrow: 'Built for the road',
     items: [

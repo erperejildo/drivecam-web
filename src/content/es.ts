@@ -106,6 +106,12 @@ export const es: SiteContent = {
     secondaryCta: 'Ver qué desbloquea PRO',
     badges: ['Plan gratis disponible', 'Funciona sin conexión', 'Privada por diseño'],
   },
+  promoVideo: {
+    eyebrow: 'Descubre DriveCam',
+    title: 'Cada viaje, a un toque.',
+    description:
+      'Mira cómo DriveCam convierte el móvil que ya llevas contigo en una dashcam fiable.',
+  },
   stats: {
     eyebrow: 'Hecha para la carretera',
     items: [

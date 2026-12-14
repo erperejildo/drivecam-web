@@ -198,6 +198,11 @@ export interface SiteContent {
     secondaryCta: string
     badges: string[]
   }
+  promoVideo: {
+    eyebrow: string
+    title: string
+    description: string
+  }
   stats: {
     eyebrow: string
     items: Stat[]

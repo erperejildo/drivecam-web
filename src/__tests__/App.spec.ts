@@ -41,6 +41,14 @@ describe('App shell', () => {
     expect(wrapper.text()).toContain('Precios')
   })
 
+  it('renders the locale-specific promotional video', async () => {
+    const english = await mountApp('/en')
+    expect(english.wrapper.find('iframe').attributes('src')).toContain('jBwhLguh33w')
+
+    const spanish = await mountApp('/es')
+    expect(spanish.wrapper.find('iframe').attributes('src')).toContain('44ZhdyWlMvI')
+  })
+
   it('renders the not-found view for unknown routes', async () => {
     const { wrapper } = await mountApp('/en/does-not-exist')
     expect(wrapper.text()).toContain('404')

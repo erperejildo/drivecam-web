@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import HeroSection from '@/components/sections/HeroSection.vue'
+import PromoVideoSection from '@/components/sections/PromoVideoSection.vue'
 import StatsBand from '@/components/sections/StatsBand.vue'
 import GapSection from '@/components/sections/GapSection.vue'
 import SolutionSection from '@/components/sections/SolutionSection.vue'
@@ -15,6 +16,7 @@ const { site } = useLocale()
 <template>
   <div class="home-view">
     <HeroSection />
+    <PromoVideoSection />
     <StatsBand />
     <GapSection />
     <SolutionSection />
