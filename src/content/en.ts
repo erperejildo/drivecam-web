@@ -111,8 +111,7 @@ export const en: SiteContent = {
   promoVideo: {
     eyebrow: 'See DriveCam in action',
     title: 'Every drive, one tap away.',
-    description:
-      'Watch how DriveCam turns the phone you already carry into a reliable dashcam.',
+    description: 'Watch how DriveCam turns the phone you already carry into a reliable dashcam.',
   },
   stats: {
     eyebrow: 'Built for the road',
